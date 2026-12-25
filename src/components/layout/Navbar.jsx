@@ -26,7 +26,7 @@ export default function Navbar({ isDark, onToggleTheme }) {
       className={`fixed top-0 inset-x-0 z-[60] transition-all duration-300 ${
         scrolled
           ? "py-3 glass shadow-sm"
-          : "py-5 bg-transparent border-b border-transparent"
+          : "py-5 bg-white dark:bg-[var(--color-bg-dark)] border-b border-transparent"
       }`}
     >
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 sm:px-8">
