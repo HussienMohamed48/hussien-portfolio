@@ -3,6 +3,19 @@
 // card preview and falls back to the icon tile when absent.
 export const PROJECTS = [
   {
+    id: "shortlist",
+    title: "Shortlist — Job Application Tracker",
+    type: "Full-Stack Application",
+    description:
+      "A tracker for a job search: add each application, move it through applied, screening, interview, offer or rejected, and keep the notes you need before the next call. Real accounts with hashed passwords and server-side sessions, and every row scoped to the signed-in user. Next.js API routes over Postgres on Neon, with search, stage filters, a summary header, soft delete and restore.",
+    technologies: ["Next.js", "React", "TypeScript", "Postgres", "Neon", "Node.js"],
+    github: "https://github.com/HussienMohamed48/shortlist",
+    liveDemo: "https://shortlist-sooty-nine.vercel.app",
+    image: "/preview-shortlist.png",
+    icon: "ListChecks",
+    accent: "from-emerald-600 to-teal-800",
+  },
+  {
     id: "flatstock",
     title: "Flatstock — Production Board",
     type: "Front-End Application",
