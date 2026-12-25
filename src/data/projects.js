@@ -1,40 +1,82 @@
 // Centralized project data.
-// `github` / `liveDemo` are left empty until real URLs exist — the
-// Projects section hides those buttons automatically when a value is falsy.
+// `github` / `liveDemo` render as buttons when present; `image` renders as the
+// card preview and falls back to the icon tile when absent.
 export const PROJECTS = [
   {
     id: "bakery",
     title: "Interactive Bakery Website",
     type: "Web Application",
     description:
-      "A responsive bakery website with a modern UI, smooth navigation, and an inviting browsing experience across devices.",
-    technologies: ["React", "HTML", "CSS", "JavaScript"],
-    github: "",
-    liveDemo: "",
+      "A responsive Arabic (RTL) bakery storefront with a mobile-first layout, product filtering, a cart with live totals, and regex-based form validation.",
+    technologies: ["HTML", "CSS", "JavaScript"],
+    github: "https://github.com/HussienMohamed48/bakery-landing-page",
+    liveDemo: "https://hussien-bakery.surge.sh",
+    image: "/preview-bakery.jpg",
     icon: "Croissant",
     accent: "from-amber-400 to-orange-500",
   },
   {
     id: "pharmacy",
     title: "Pharmacy Management System",
-    type: "Desktop Application",
+    type: "Full-Stack Web Application",
     description:
-      "A desktop application for managing pharmacy inventory and medicine records, built to keep stock data organized and accessible.",
-    technologies: ["C#", "SQL Server"],
-    github: "",
-    liveDemo: "",
+      "A pharmacy management system covering inventory, prescriptions and orders, with role-based access for customers, pharmacists and doctors. The linked demo runs the interface on in-browser data.",
+    technologies: ["ASP.NET", "C#", "SQL Server"],
+    github: "https://github.com/HussienMohamed48/pharmacy-management-system",
+    liveDemo: "https://hussien-pharmacy.surge.sh",
+    image: "/preview-pharmacy.jpg",
     icon: "Pill",
     accent: "from-emerald-400 to-teal-500",
+  },
+  {
+    id: "ecommerce-api",
+    title: "E-Commerce REST API",
+    type: "Back-End REST API",
+    description:
+      "A RESTful API for an e-commerce platform on a layered ASP.NET Core Web API architecture, with JWT authentication, EF Core code-first migrations, pagination, filtering and Swagger-documented endpoints.",
+    technologies: ["ASP.NET Core", "EF Core", "SQL Server"],
+    github: "",
+    liveDemo: "",
+    image: "",
+    icon: "Server",
+    accent: "from-violet-400 to-purple-600",
+  },
+  {
+    id: "phone-repair",
+    title: "Phone Repair Landing Page",
+    type: "Landing Page",
+    description:
+      "An Arabic (RTL) landing page for a phone repair shop in Giza: repair pricing, turnaround and warranty, plus a booking path.",
+    technologies: ["HTML", "CSS", "JavaScript"],
+    github: "https://github.com/HussienMohamed48/phone-repair-landing-page",
+    liveDemo: "https://hussien-phone-repair.surge.sh",
+    image: "/preview-phone-repair.jpg",
+    icon: "Smartphone",
+    accent: "from-sky-400 to-blue-600",
+  },
+  {
+    id: "gym",
+    title: "Gym Landing Page — Fit Zone 2",
+    type: "Landing Page",
+    description:
+      "A dark-themed Arabic (RTL) landing page for a gym in Giza: programs, trainers, class timetable and pricing, with a WhatsApp call to action.",
+    technologies: ["HTML", "CSS", "JavaScript"],
+    github: "https://github.com/HussienMohamed48/gym-landing-page",
+    liveDemo: "https://fitzone2.surge.sh",
+    image: "/preview-gym.jpg",
+    icon: "Dumbbell",
+    accent: "from-lime-400 to-green-600",
   },
   {
     id: "game",
     title: "2D Action Game",
     type: "Game Development",
     description:
-      "A 2D action game featuring character movement and core gameplay mechanics, built as an exploration into game development.",
-    technologies: ["Unity", "C#"],
+      "A 2D action game written in C++ without a game engine: state-driven enemy AI, projectile systems, hand-rolled physics and collision detection, and multi-level progression.",
+    technologies: ["C++"],
     github: "",
     liveDemo: "",
+    image: "",
     icon: "Swords",
     accent: "from-sky-400 to-blue-600",
   },

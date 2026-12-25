@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# TODO: once deployed, replace with your real domain, e.g.
-# Sitemap: https://your-domain.vercel.app/sitemap.xml
+Sitemap: https://hussien-portfolio-three.vercel.app/sitemap.xml

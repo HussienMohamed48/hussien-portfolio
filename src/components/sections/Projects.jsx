@@ -1,10 +1,20 @@
-import { Croissant, Pill, Swords, Github, ExternalLink, ImageOff } from "lucide-react";
+import {
+  Croissant,
+  Pill,
+  Swords,
+  Smartphone,
+  Dumbbell,
+  Server,
+  Github,
+  ExternalLink,
+  ImageOff,
+} from "lucide-react";
 import { PROJECTS } from "../../data/projects";
 import SectionHeading from "../ui/SectionHeading";
 import Reveal from "../ui/Reveal";
 import Card from "../ui/Card";
 
-const ICONS = { Croissant, Pill, Swords };
+const ICONS = { Croissant, Pill, Swords, Smartphone, Dumbbell, Server };
 
 export default function Projects() {
   return (
@@ -13,7 +23,7 @@ export default function Projects() {
         <SectionHeading
           eyebrow="Projects"
           title="Things I've built."
-          description="A mix of front-end, desktop, and game projects — each one taught me something different about building software."
+          description="A mix of front-end, back-end and game projects — each one taught me something different about building software."
         />
 
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -23,22 +33,33 @@ export default function Projects() {
             return (
               <Reveal key={project.id} delay={i * 0.1}>
                 <Card className="group flex h-full flex-col overflow-hidden p-0">
-                  <div
-                    className={`relative flex h-40 items-center justify-center overflow-hidden bg-gradient-to-br ${project.accent}`}
-                    role="img"
-                    aria-label={`${project.title} — icon placeholder, no screenshot available`}
-                  >
-                    <div className="absolute inset-0 opacity-20 dot-grid" />
-                    <Icon
-                      size={56}
-                      strokeWidth={1.4}
-                      aria-hidden="true"
-                      className="relative text-white drop-shadow-sm transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-6"
-                    />
-                    <span className="absolute bottom-3 right-4 inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-widest text-white/70">
-                      <ImageOff size={12} aria-hidden="true" />
-                      No preview available
-                    </span>
+                  <div className="relative h-40 overflow-hidden">
+                    {project.image ? (
+                      <img
+                        src={project.image}
+                        alt={`${project.title} — screenshot of the live site`}
+                        loading="lazy"
+                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      />
+                    ) : (
+                      <div
+                        className={`relative flex h-full items-center justify-center overflow-hidden bg-gradient-to-br ${project.accent}`}
+                        role="img"
+                        aria-label={`${project.title} — icon placeholder, no screenshot available`}
+                      >
+                        <div className="absolute inset-0 opacity-20 dot-grid" />
+                        <Icon
+                          size={56}
+                          strokeWidth={1.4}
+                          aria-hidden="true"
+                          className="relative text-white drop-shadow-sm transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-6"
+                        />
+                        <span className="absolute bottom-3 right-4 inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-widest text-white/70">
+                          <ImageOff size={12} aria-hidden="true" />
+                          No preview available
+                        </span>
+                      </div>
+                    )}
                   </div>
 
                   <div className="flex flex-1 flex-col p-6 sm:p-7">
