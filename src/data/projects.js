@@ -3,6 +3,19 @@
 // card preview and falls back to the icon tile when absent.
 export const PROJECTS = [
   {
+    id: "ledger",
+    title: "Ledger — Revenue Analytics Dashboard",
+    type: "Front-End Application",
+    description:
+      "A subscription analytics dashboard built in React and TypeScript: daily MRR trend, revenue movement across new, expansion and churn, plan/region/date filters that drive every number, and a searchable, sortable account book. Charts are hand-written SVG, with light and dark themes and full keyboard support.",
+    technologies: ["React", "TypeScript", "Vite", "SVG", "CSS"],
+    github: "https://github.com/HussienMohamed48/ledger-revenue-dashboard",
+    liveDemo: "https://ledger-dashboard-xi.vercel.app",
+    image: "/preview-ledger.png",
+    icon: "TrendingUp",
+    accent: "from-orange-400 to-rose-500",
+  },
+  {
     id: "bakery",
     title: "Interactive Bakery Website",
     type: "Web Application",
