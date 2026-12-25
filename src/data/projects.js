@@ -75,7 +75,7 @@ export const PROJECTS = [
       "A REST API for an online store: products with search, filters and paging, categories, a per-user cart, and checkout that turns the cart into an order and moves it through its stages. ASP.NET Core 8 and C# with EF Core migrations on PostgreSQL, JWT bearer auth with hashed passwords, role checks on the admin routes, and a Swagger UI you can call from the browser.",
     technologies: ["ASP.NET Core", "C#", "EF Core", "PostgreSQL", "JWT", "Swagger"],
     github: "https://github.com/HussienMohamed48/ecommerce-api",
-    liveDemo: "http://shop-api.flyasp.net/swagger",
+    liveDemo: "https://shop-api.flyasp.net/swagger",
     image: "/preview-ecommerce.png",
     icon: "Server",
     accent: "from-violet-400 to-purple-600",
