@@ -3,6 +3,19 @@
 // card preview and falls back to the icon tile when absent.
 export const PROJECTS = [
   {
+    id: "flatstock",
+    title: "Flatstock — Production Board",
+    type: "Front-End Application",
+    description:
+      "A Kanban board for a screen-printing shop. Drag and drop is written by hand with pointer events (no dnd library) and works with mouse and touch; cards move between stages, reorder, and every change is undoable. Includes search and composed label/owner/due filters, keyboard shortcuts, IndexedDB persistence, and JSON import/export.",
+    technologies: ["React", "TypeScript", "Vite", "Pointer Events", "IndexedDB", "CSS"],
+    github: "https://github.com/HussienMohamed48/flatstock",
+    liveDemo: "https://flatstock-pi.vercel.app",
+    image: "/preview-flatstock.png",
+    icon: "Columns3",
+    accent: "from-stone-400 to-amber-600",
+  },
+  {
     id: "ledger",
     title: "Ledger — Revenue Analytics Dashboard",
     type: "Front-End Application",

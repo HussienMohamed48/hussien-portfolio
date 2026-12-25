@@ -6,6 +6,7 @@ import {
   Smartphone,
   Dumbbell,
   Server,
+  Columns3,
   Github,
   ExternalLink,
   ImageOff,
@@ -15,7 +16,7 @@ import SectionHeading from "../ui/SectionHeading";
 import Reveal from "../ui/Reveal";
 import Card from "../ui/Card";
 
-const ICONS = { Croissant, Pill, Swords, Smartphone, Dumbbell, Server, TrendingUp };
+const ICONS = { Croissant, Pill, Swords, Smartphone, Dumbbell, Server, TrendingUp, Columns3 };
 
 export default function Projects() {
   return (
