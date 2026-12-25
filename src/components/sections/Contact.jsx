@@ -69,7 +69,7 @@ export default function Contact() {
                     <p className="mb-1 font-mono text-xs uppercase tracking-wide text-slate-500 dark:text-slate-500">
                       {channel.label}
                     </p>
-                    <p className="text-sm sm:text-base font-medium text-slate-900 dark:text-white break-all">
+                    <p className="text-sm sm:text-base font-medium text-slate-900 dark:text-white break-words">
                       {channel.value}
                     </p>
                   </div>
